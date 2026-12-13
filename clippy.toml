@@ -1,0 +1,12 @@
+too-many-arguments-threshold = 8
+type-complexity-threshold = 250
+doc-valid-idents = [
+    "LibraRust",
+    "PDFium",
+    "WebView",
+    "SQLx",
+    "Tantivy",
+    "Tesseract",
+    "Dioxus",
+    "..",
+]

@@ -1,0 +1,11 @@
+LibraRust
+Copyright 2026 LibraRust contributors
+
+This product includes software developed by third parties. See the
+dependency licenses recorded by `cargo metadata` and `cargo deny`.
+
+Runtime components distributed with the Windows build may include:
+
+- PDFium (BSD-3-Clause), https://pdfium.googlesource.com/pdfium/
+- Tesseract OCR (Apache-2.0), https://github.com/tesseract-ocr/tesseract
+- Tesseract language data (Apache-2.0 for the `tessdata` repository)

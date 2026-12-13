@@ -1,0 +1,44 @@
+name: Đề xuất tính năng
+description: Đề xuất tính năng hoặc cải tiến cho LibraRust.
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Vấn đề người dùng
+      description: Mô tả nhu cầu, không chỉ giải pháp kỹ thuật.
+      placeholder: "Khi quản lý nhiều bản in của cùng một tác phẩm, tôi không thể ..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Đề xuất
+      description: Hành vi mong muốn, phạm vi, ví dụ sử dụng.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Giải pháp thay thế đã cân nhắc
+      description: Có thể bỏ trống nếu không có.
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Ảnh hưởng dự kiến
+      description: Schema, migration, UI/i18n, hiệu năng, quyền riêng tư, license, dependency native?
+      placeholder: "Ví dụ: cần thêm bảng + migration; không gọi mạng."
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Kiểm tra trước khi gửi
+      options:
+        - label: Tính năng nằm trong phạm vi PRD/ROADMAP hoặc tôi đã nêu rõ vì sao cần mở rộng phạm vi.
+          required: true
+        - label: Đề xuất không yêu cầu telemetry, feature gating hoặc gửi dữ liệu ra ngoài mặc định.
+          required: true

@@ -1,0 +1,433 @@
+# LICENSING MODEL — LIBRARUST COMMUNITY EDITION
+
+**Phiên bản:** 2.0  
+**Trạng thái:** Final  
+**Phạm vi:** Tập trung 100% vào Community Edition
+
+---
+
+## 1. MỤC TIÊU
+
+Tài liệu này định nghĩa triết lý và nguyên tắc phân phối LibraRust Community Edition:
+
+- **Miễn phí vĩnh viễn:** Không có phiên bản trả phí, không có subscription.
+- **Open-source:** Toàn bộ mã nguồn mở, cho phép cộng đồng đóng góp và fork.
+- **Không giới hạn:** Không giới hạn số lượng tài liệu, tính năng, hoặc thiết bị.
+- **Offline-first:** Hoạt động hoàn toàn không cần Internet.
+- **Privacy-respecting:** Không thu thập dữ liệu người dùng, không telemetry bắt buộc.
+
+Mô hình phải thỏa mãn các nguyên tắc:
+
+1. **Một sản phẩm duy nhất:** Không có bản "free" và "paid". Mọi tính năng đều miễn phí.
+2. **Không crippleware:** Không giới hạn số lượng tài liệu, không watermark, không popup.
+3. **Không lock-in:** Dữ liệu luôn thuộc về người dùng, có thể xuất ra bất kỳ lúc nào.
+4. **Community-driven:** Phát triển dựa trên phản hồi và đóng góp từ cộng đồng.
+5. **Transparent:** Mọi quyết định kỹ thuật và lộ trình đều công khai.
+
+---
+
+## 2. CÁC TÍNH NĂNG COMMUNITY EDITION
+
+### 2.1. Quản lý thư viện (Không giới hạn)
+
+| Tính năng | Chi tiết |
+|---|---|
+| Số lượng tài liệu | Không giới hạn |
+| Bộ sưu tập | Không giới hạn |
+| Tag | Không giới hạn |
+| Metadata | Đầy đủ, tùy chỉnh |
+| Tác giả, nhà xuất bản | Quản lý đầy đủ |
+| Chủ đề, danh mục | Phân cấp linh hoạt |
+| Phiên bản tài liệu | Quản lý nhiều ấn bản |
+
+### 2.2. PDF Reader
+
+| Tính năng | Chi tiết |
+|---|---|
+| Đọc PDF | Trực tiếp trên ứng dụng |
+| Điều hướng | Trang, bookmark, thumbnail |
+| Zoom | Fit width, fit page, custom |
+| Highlight | Nhiều màu, tùy chỉnh |
+| Annotation | Ghi chú, sticky notes |
+| Search trong PDF | Tìm kiếm nội dung |
+| Progress tracking | Lưu trang đọc gần nhất |
+
+### 2.3. Tìm kiếm
+
+| Tính năng | Chi tiết |
+|---|---|
+| Full-text search | Tantivy, BM25 ranking |
+| Metadata search | Tác giả, tiêu đề, tag |
+| Tiếng Việt | Có dấu và không dấu |
+| Exact phrase | Tìm kiếm chính xác |
+| Fuzzy search | Tìm kiếm gần đúng |
+| Search filters | Lọc theo bộ sưu tập, tác giả, năm |
+| Page-level results | Mở đúng trang chứa kết quả |
+
+### 2.4. OCR
+
+| Tính năng | Chi tiết |
+|---|---|
+| OCR tiếng Việt | Tesseract local |
+| OCR tiếng Anh | Tesseract local |
+| Batch processing | OCR hàng loạt |
+| Progress tracking | Theo dõi tiến độ |
+| Quality control | Dashboard phát hiện lỗi |
+| Confidence score | Lưu độ tin cậy |
+| Coordinate extraction | Tọa độ văn bản |
+
+### 2.5. AI Integration (BYOK - Bring Your Own Key)
+
+| Tính năng | Chi tiết |
+|---|---|
+| API providers | OpenAI, Anthropic, Gemini, OpenRouter |
+| Local AI | Ollama, llama.cpp |
+| RAG | Hỏi đáp trên tài liệu |
+| AI Chat | Trò chuyện với AI |
+| Document summary | Tóm tắt tài liệu |
+| Cross-document analysis | So sánh nhiều tài liệu |
+| Citation | Trích dẫn nguồn (tài liệu, trang) |
+| Budget control | Giới hạn chi phí API |
+| Privacy control | Xác nhận trước khi gửi dữ liệu |
+
+### 2.6. Knowledge Management
+
+| Tính năng | Chi tiết |
+|---|---|
+| Knowledge Graph | Trực quan hóa quan hệ tài liệu |
+| Bi-directional linking | Liên kết 2 chiều giữa notes và PDF |
+| Markdown editor | Ghi chú, liên kết |
+| Tags & categories | Phân loại linh hoạt |
+| Collections | Bộ sưu tập tùy chỉnh |
+
+### 2.7. Export & Integration
+
+| Tính năng | Chi tiết |
+|---|---|
+| Export Excel | Metadata, danh sách tài liệu |
+| Export Word | Báo cáo, danh sách |
+| Export BibTeX | Trích dẫn học thuật |
+| Export CSV | Dữ liệu thô |
+| Local REST API | Tích hợp với công cụ bên ngoài |
+| CLI tool | Command-line interface |
+
+### 2.8. Plugin System
+
+| Tính năng | Chi tiết |
+|---|---|
+| WASM plugins | Plugin architecture an toàn |
+| Community plugins | Cộng đồng phát triển |
+| Plugin marketplace | (Tương lai) |
+
+### 2.9. Data Management
+
+| Tính năng | Chi tiết |
+|---|---|
+| Backup | Toàn bộ thư viện |
+| Restore | Khôi phục từ backup |
+| Encrypted Vault | AES-256 cho tài liệu nhạy cảm |
+| Audit logs | Lịch sử thao tác (local) |
+| Integrity check | Kiểm tra SHA-256 |
+| Duplicate detection | Phát hiện file trùng |
+
+### 2.10. Cross-platform
+
+| Nền tảng | Trạng thái |
+|---|---|
+| Windows 10/11 | Chính thức |
+| macOS | (Tương lai) |
+| Linux | (Tương lai) |
+
+---
+
+## 3. NGUYÊN TẮC KHÔNG GIỚI HẠN
+
+### 3.1. Không giới hạn số lượng
+
+- **Tài liệu:** Không giới hạn số lượng PDF, EPUB, hoặc các định dạng khác.
+- **Bộ sưu tập:** Không giới hạn số lượng bộ sưu tập.
+- **Tag:** Không giới hạn số lượng tag.
+- **Metadata:** Không giới hạn trường metadata tùy chỉnh.
+- **AI queries:** Không giới hạn số lượng câu hỏi AI (người dùng tự trả phí API).
+
+### 3.2. Không giới hạn tính năng
+
+- Mọi tính năng đều có sẵn trong Community Edition.
+- Không có tính năng "Pro" hoặc "Premium".
+- Không có feature gating.
+
+### 3.3. Không giới hạn thiết bị
+
+- Người dùng có thể cài đặt trên bao nhiêu thiết bị tùy thích.
+- Không có cơ chế activation hoặc device limit.
+- Đồng bộ qua các công cụ bên ngoài (Syncthing, Nextcloud, Dropbox) hoàn toàn miễn phí.
+
+---
+
+## 4. OPEN-SOURCE STRATEGY
+
+### 4.1. License
+
+**Đề xuất:** Apache License 2.0
+
+**Lý do:**
+- Cho phép sử dụng thương mại.
+- Cho phép sửa đổi và phân phối.
+- Không yêu cầu mở mã nguồn của sản phẩm phái sinh.
+- Được cộng đồng doanh nghiệp chấp nhận.
+- Bảo vệ khỏi kiện tụng về bằng sáng chế.
+
+**Các lựa chọn khác:**
+- **MIT:** Đơn giản hơn, nhưng ít bảo vệ hơn.
+- **GPLv3:** Yêu cầu mở mã nguồn sản phẩm phái sinh, có thể giảm adoption từ doanh nghiệp.
+- **AGPL:** Giống GPL nhưng áp dụng cho SaaS, quá restrictive cho project này.
+
+### 4.2. Repository Structure
+
+```
+librarust/
+├── src/                    # Mã nguồn chính
+├── docs/                   # Tài liệu
+│   ├── PRODUCT_REQUIREMENTS.md
+│   ├── ARCHITECTURE.md
+│   ├── DATA_MODEL.md
+│   ├── MODULES.md
+│   ├── CODING_GUIDELINES.md
+│   └── TEST_PLAN.md
+├── tests/                  # Test suites
+├── examples/               # Ví dụ sử dụng
+├── plugins/                # Plugin examples
+├── scripts/                # Build scripts
+└── .github/                # CI/CD, templates
+```
+
+### 4.3. Contribution Guidelines
+
+**Quy trình đóng góp:**
+1. Fork repository.
+2. Tạo branch mới cho feature/bugfix.
+3. Tuân thủ coding guidelines.
+4. Viết test cho code mới.
+5. Submit pull request.
+6. Review và merge bởi maintainers.
+
+**Nguyên tắc:**
+- Mọi đóng góp đều được chào đón.
+- Code phải tuân thủ architecture đã định nghĩa.
+- Không được phá vỡ backward compatibility mà không có lý do chính đáng.
+- Mọi thay đổi lớn cần được thảo luận trong issue trước.
+
+### 4.4. Community Building
+
+**Kênh giao tiếp:**
+- GitHub Issues: Bug reports, feature requests.
+- GitHub Discussions: Thảo luận chung.
+- Discord/Matrix: Chat real-time (tương lai).
+- Blog: Cập nhật kỹ thuật, changelog.
+
+**Hoạt động cộng đồng:**
+- Tổ chức code sprint định kỳ.
+- Viết blog kỹ thuật về kiến trúc, challenges.
+- Tham gia các hội nghị Rust, open-source.
+- Tạo tutorial, video hướng dẫn.
+
+---
+
+## 5. PRIVACY VÀ DATA SAFETY
+
+### 5.1. Nguyên tắc Privacy
+
+1. **Không thu thập dữ liệu:** Không có telemetry bắt buộc.
+2. **Không tracking:** Không theo dõi hành vi người dùng.
+3. **Không analytics:** Không gửi dữ liệu sử dụng về server.
+4. **Optional crash reporting:** Nếu có, phải opt-in và chỉ gửi stack trace.
+5. **AI data control:** Người dùng quyết định dữ liệu nào được gửi đến AI providers.
+
+### 5.2. Data Ownership
+
+- **Dữ liệu thuộc về người dùng:** Toàn bộ PDF, metadata, notes đều nằm trên máy người dùng.
+- **Không lock-in:** Có thể xuất toàn bộ dữ liệu ra ngoài bất kỳ lúc nào.
+- **Không phụ thuộc server:** Ứng dụng hoạt động hoàn toàn offline.
+- **Không account bắt buộc:** Không cần tạo tài khoản để sử dụng.
+
+### 5.3. Data Safety
+
+**Nguyên tắc:**
+1. **Không ghi đè file gốc:** File PDF gốc luôn được bảo vệ.
+2. **Checksum verification:** Kiểm tra SHA-256 khi import.
+3. **Backup/Restore:** Hỗ trợ backup toàn bộ thư viện.
+4. **Integrity check:** Phát hiện file hỏng, trang thiếu.
+5. **Recovery:** Khả năng khôi phục sau crash.
+6. **Migration:** Database migration an toàn, có rollback.
+
+**Cơ chế:**
+- Lưu trữ file gốc riêng biệt với metadata.
+- Sử dụng ID nội bộ ổn định, không phụ thuộc tên file.
+- Lịch sử phiên bản cho metadata.
+- Audit logs cho mọi thao tác quan trọng.
+
+---
+
+## 6. AUDIT LOGS (CHO TRANSPARENCY)
+
+### 6.1. Mục đích
+
+Audit logs trong Community Edition không phải cho compliance hay enterprise, mà cho:
+- **Transparency:** Người dùng biết ứng dụng đã làm gì.
+- **Debugging:** Hỗ trợ troubleshooting.
+- **Trust:** Xây dựng niềm tin với cộng đồng.
+
+### 6.2. Các sự kiện được ghi log
+
+| Sự kiện | Thông tin |
+|---|---|
+| `document_imported` | document_id, timestamp, source |
+| `document_deleted` | document_id, timestamp |
+| `metadata_updated` | document_id, field, timestamp |
+| `ocr_completed` | document_id, pages, quality, timestamp |
+| `search_performed` | query, results_count, timestamp |
+| `ai_query_sent` | provider, tokens, timestamp (không gửi nội dung) |
+| `backup_created` | timestamp, size |
+| `restore_completed` | timestamp, documents_restored |
+| `integrity_check` | timestamp, issues_found |
+
+### 6.3. Lưu trữ và truy cập
+
+- Logs được lưu local trong thư mục ứng dụng.
+- Có thể xem qua UI (Admin → Logs).
+- Có thể xuất ra file JSON/CSV.
+- Tự động rotate sau 90 ngày (có thể cấu hình).
+- Không gửi logs đi đâu cả.
+
+---
+
+## 7. ROADMAP HƯỚNG TỚI CỘNG ĐỒNG
+
+### 7.1. Giai đoạn 1: MVP (Tháng 1-6)
+
+**Mục tiêu:** Ứng dụng hoạt động, có thể sử dụng thực tế.
+
+**Công việc:**
+- Hoàn thành Phase 0-6 từ tài liệu gốc.
+- Quản lý thư viện, PDF reader, search, OCR.
+- Release bản alpha trên GitHub.
+- Viết tài liệu đầy đủ.
+
+**Kết quả:**
+- Ứng dụng chạy trên Windows.
+- Có thể quản lý thư viện PDF thực tế.
+- Cộng đồng early adopters.
+
+### 7.2. Giai đoạn 2: Community Building (Tháng 7-12)
+
+**Mục tiêu:** Xây dựng cộng đồng người dùng và contributors.
+
+**Công việc:**
+- Hoàn thành Phase 7 (AI integration).
+- Release bản beta.
+- Viết blog kỹ thuật.
+- Tham gia các diễn đàn Rust, open-source.
+- Tổ chức code sprint.
+- Thu thập feedback.
+
+**Kết quả:**
+- 1.000+ GitHub stars.
+- 100+ users aktif.
+- 10+ contributors.
+- Feedback để cải thiện.
+
+### 7.3. Giai đoạn 3: Ecosystem (Năm 2)
+
+**Mục tiêu:** Xây dựng hệ sinh thái plugin và integrations.
+
+**Công việc:**
+- Hoàn thành Phase 8 (Enterprise features).
+- Plugin marketplace.
+- Integrations với Zotero, Obsidian.
+- macOS và Linux support.
+- Documentation site.
+
+**Kết quả:**
+- 5.000+ GitHub stars.
+- 1.000+ users aktif.
+- 50+ contributors.
+- 20+ plugins.
+
+### 7.4. Giai đoạn 4: Sustainability (Năm 3+)
+
+**Mục tiêu:** Đảm bảo dự án bền vững.
+
+**Các mô hình có thể:**
+- **Sponsorships:** GitHub Sponsors, OpenCollective.
+- **Consulting:** Dịch vụ tư vấn, tùy chỉnh cho doanh nghiệp.
+- **Support contracts:** Hỗ trợ ưu tiên cho tổ chức.
+- **Hosting services:** (Tùy chọn) Hosted version cho người không muốn tự cài.
+
+**Nguyên tắc:**
+- Không bán tính năng.
+- Không đưa tính năng vào paywall.
+- Luôn giữ Community Edition đầy đủ và miễn phí.
+
+---
+
+## 8. CÁC QUYẾT ĐỊNH ĐÃ CHỐT
+
+| Quyết định | Lựa chọn | Lý do |
+|---|---|---|
+| License | Apache 2.0 | Cân bằng giữa freedom và protection |
+| Mô hình | 100% miễn phí | Tối đa hóa adoption |
+| Telemetry | Không có | Privacy-first |
+| Feature gating | Không | Không crippleware |
+| Account | Không bắt buộc | Không friction |
+| Sync | Tự quản lý | Không phụ thuộc server |
+| AI | BYOK | Người dùng kiểm soát chi phí |
+
+---
+
+## 9. TIÊU CHÍ NGHIỆM THU
+
+### 9.1. Tiêu chí sản phẩm
+
+| Tiêu chí | Mô tả |
+|---|---|
+| Hoạt động offline | Không cần Internet cho mọi tính năng cơ bản |
+| Không giới hạn | Không có giới hạn số lượng tài liệu, tính năng |
+| Data safety | Không mất dữ liệu, không ghi đè file gốc |
+| Privacy | Không thu thập dữ liệu người dùng |
+| Performance | Responsive trên phần cứng thông thường |
+| Cross-platform | Windows chính thức, macOS/Linux tương lai |
+
+### 9.2. Tiêu chí cộng đồng
+
+| Tiêu chí | Mô tả |
+|---|---|
+| Documentation | Đầy đủ, dễ hiểu |
+| Contribution | Dễ dàng đóng góp |
+| Communication | Responsive với issues, discussions |
+| Transparency | Roadmap công khai, decisions documented |
+| Sustainability | Có kế hoạch duy trì dài hạn |
+
+---
+
+## 10. TÀI LIỆU LIÊN QUAN
+
+- `PRODUCT_REQUIREMENTS.md` — Yêu cầu sản phẩm tổng thể
+- `ARCHITECTURE.md` — Kiến trúc hệ thống
+- `AGENTS.md` — Quy tắc làm việc với AI agent
+- `MODULES.md` — Đặc tả từng module
+- `CONTRIBUTING.md` — Hướng dẫn đóng góp (sẽ viết)
+- `CODE_OF_CONDUCT.md` — Quy tắc ứng xử (sẽ viết)
+
+---
+
+## KẾT LUẬN
+
+LibraRust Community Edition được xây dựng với triết lý:
+
+1. **Miễn phí và mở:** Mọi tính năng đều miễn phí, mã nguồn mở.
+2. **Không giới hạn:** Không giới hạn số lượng, tính năng, thiết bị.
+3. **Privacy-first:** Không thu thập dữ liệu, hoạt động offline.
+4. **Community-driven:** Phát triển dựa trên đóng góp và phản hồi.
+5. **Data ownership:** Dữ liệu thuộc về người dùng, không lock-in.
+
+Mô hình này tối đa hóa adoption, xây dựng cộng đồng mạnh, và tạo nền tảng bền vững cho dự án dài hạn. Thành công của dự án được đo bằng số lượng người dùng hài lòng và đóng góp từ cộng đồng, không phải bằng doanh thu.

@@ -1,0 +1,13 @@
+# Keep the working tree identical on every platform (see .editorconfig).
+* text=auto eol=lf
+
+# Two trailing spaces are a hard line break in Markdown/plain text.
+*.md whitespace=-blank-at-eol
+*.txt whitespace=-blank-at-eol
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.db binary

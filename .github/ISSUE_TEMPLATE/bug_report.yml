@@ -1,0 +1,79 @@
+name: Báo lỗi
+description: Báo một lỗi có thể tái hiện trong LibraRust.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cảm ơn bạn đã báo lỗi. Vui lòng **không** đăng nội dung sách có bản quyền,
+        dữ liệu cá nhân, API key hoặc toàn bộ database. Nếu đây là lỗ hổng bảo mật,
+        hãy làm theo `SECURITY.md` thay vì mở issue công khai.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Tóm tắt
+      description: Lỗi gì, xảy ra ở đâu, ảnh hưởng thế nào?
+      placeholder: "Ví dụ: nút Next trang trong PDF reader bỏ qua trang trống."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Các bước tái hiện
+      description: Càng ngắn và chính xác càng tốt.
+      placeholder: |
+        1. Mở thư viện ...
+        2. Mở tài liệu ...
+        3. Bấm ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Hành vi mong đợi
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Hành vi thực tế
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Phiên bản LibraRust
+      placeholder: "0.1.0 hoặc commit hash"
+    validations:
+      required: true
+
+  - type: input
+    id: windows
+    attributes:
+      label: Phiên bản Windows
+      placeholder: "Windows 11 23H2 x64"
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log / ảnh chụp (đã lọc dữ liệu nhạy cảm)
+      render: text
+      description: Dán log từ `logs/`, không dán nội dung tài liệu hoặc secret.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Kiểm tra trước khi gửi
+      options:
+        - label: Tôi đã tìm issue trùng trước khi mở issue này.
+          required: true
+        - label: Tôi đã xóa nội dung sách, dữ liệu cá nhân và secret khỏi log/ảnh.
+          required: true

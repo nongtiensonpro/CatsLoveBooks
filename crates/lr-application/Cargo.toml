@@ -1,0 +1,17 @@
+[package]
+name = "lr-application"
+description = "LibraRust application layer: use cases, ports and application errors"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+async-trait.workspace = true
+jiff.workspace = true
+lr-domain.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

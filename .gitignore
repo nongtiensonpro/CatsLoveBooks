@@ -1,0 +1,37 @@
+# Rust build output
+/target
+**/*.rs.bk
+
+# Local development tools (portable compiler toolchain, checksums)
+/.tools/
+
+# Local databases and library data
+*.db
+*.db-wal
+*.db-shm
+/library-test/
+/scratch/
+/library/
+
+# Local environment and editor state
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+/tmp/
+
+# Large fixtures are downloaded by script, never committed
+/fixtures/large/
+/fixtures/downloads/
+
+# Packaging output
+/dist/
+/artifacts/
