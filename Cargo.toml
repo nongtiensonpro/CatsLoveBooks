@@ -11,12 +11,12 @@ authors = ["LibraRust contributors"]
 
 [workspace.dependencies]
 # Internal crates
-lr-application = { path = "crates/lr-application" }
-lr-domain = { path = "crates/lr-domain" }
-lr-files = { path = "crates/lr-files" }
-lr-jobs = { path = "crates/lr-jobs" }
-lr-platform = { path = "crates/lr-platform" }
-lr-store-sqlite = { path = "crates/lr-store-sqlite" }
+lr-application = { version = "0.1.0", path = "crates/lr-application" }
+lr-domain = { version = "0.1.0", path = "crates/lr-domain" }
+lr-files = { version = "0.1.0", path = "crates/lr-files" }
+lr-jobs = { version = "0.1.0", path = "crates/lr-jobs" }
+lr-platform = { version = "0.1.0", path = "crates/lr-platform" }
+lr-store-sqlite = { version = "0.1.0", path = "crates/lr-store-sqlite" }
 
 # External crates
 anyhow = "1"
